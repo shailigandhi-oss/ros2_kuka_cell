@@ -24,27 +24,60 @@ ROS 2 workspace for a **robot cell** workcell: **KUKA LBR iiwa7** arm with **Rob
 
 ### Dependencies (external)
 
-- **lbr_fri_ros2_stack** – KUKA LBR description, FRI, ros2_control, MoveIt configs  
-- **ros2_robotiq_gripper** – Robotiq 2F-85 driver and description  
-- **fri** / **lbr_fri_idl** – FRI client and message definitions  
+These are cloned automatically using the provided `repos.yaml`:
 
-## Prerequisites
+| Repository | Description |
+|------------|-------------|
+| [lbr_fri_ros2_stack](https://github.com/lbr-stack/lbr_fri_ros2_stack) | KUKA LBR description, FRI, ros2_control, MoveIt configs |
+| [ros2_robotiq_gripper](https://github.com/PickNikRobotics/ros2_robotiq_gripper) | Robotiq 2F-85 driver and description |
 
-- **ROS 2** (tested with Humble on Ubuntu 22.04)
-- Workspace dependencies: LBR and Robotiq stacks in `src/` (clone or use a `repos.yaml` and `vcs import`).
+## Installation
 
-## Build
+### Prerequisites
+
+- **Ubuntu 22.04**
+- **ROS 2 Humble** ([installation guide](https://docs.ros.org/en/humble/Installation.html))
+- **ROS 2 development tools**:
 
 ```bash
-cd /path/to/cell-workcell
+sudo apt install ros-dev-tools
+```
+
+### Clone and setup
+
+1. **Create workspace and clone this repository:**
+
+```bash
+mkdir -p ~/cell_ws
+cd ~/cell_ws
+git clone https://github.com/YOUR_USERNAME/cell-workcell.git .
+```
+
+2. **Clone dependencies using vcs:**
+
+```bash
+vcs import < repos.yaml
+```
+
+3. **Install ROS dependencies:**
+
+```bash
 source /opt/ros/humble/setup.bash
+rosdep install --from-paths src -i -r -y
+```
+
+4. **Build the workspace:**
+
+```bash
 colcon build --symlink-install
 source install/setup.bash
 ```
 
+> **Note:** Replace `YOUR_USERNAME` with the actual GitHub username where this repo is hosted.
+
 ## Quick start
 
-**Control only:**
+**Control only (robot + controllers, no MoveIt/RViz):**
 
 ```bash
 ros2 launch cell_bringup bringup_cell_control.launch.py
@@ -64,7 +97,7 @@ ros2 launch cell_bringup bringup_cell_moveit.launch.py robot:=iiwa7 ee:=robotiq_
 
 ## Documentation (Doxygen)
 
-API and package documentation can be generated with Doxygen from the `src` directory:
+API and package documentation can be generated with Doxygen:
 
 ```bash
 cd src
@@ -75,30 +108,25 @@ Then open the generated index in a browser:
 
 - **Workspace docs:** [src/doc/html/index.html](src/doc/html/index.html)
 
-If you publish the HTML (e.g. via GitHub Pages from `src/doc/html/` or a `docs/` copy), replace the path above with the public URL (e.g. `https://<username>.github.io/cell-workcell/`).
-
-Per-package docs (e.g. `cell_ops_cpp` only) can be built from each package directory or via the package CMake `doc` target; see the individual package READMEs under `src/`.
+Per-package docs can be built from each package directory; see the individual package READMEs under `src/`.
 
 ## Repository layout
 
 ```
 cell-workcell/
 ├── README.md
+├── repos.yaml              # vcs import file for dependencies
 ├── src/
-│   ├── cell_bringup/
-│   ├── cell_description/
-│   ├── cell_moveit_config/
-│   ├── cell_ops_cpp/      # C++17
-│   ├── cell_scene_cpp/    # C++17
-│   ├── doc/               # mainpage.dox; doc/html/ after doxygen
-│   ├── Doxyfile           # top-level Doxygen config
-│   ├── lbr_fri_ros2_stack/
-│   ├── ros2_robotiq_gripper/
-│   ├── fri/
-│   └── lbr_fri_idl/
-├── build/
-├── install/
-└── log/
+│   ├── cell_bringup/       # Launch and controller config
+│   ├── cell_description/   # URDF/xacro for the cell
+│   ├── cell_moveit_config/ # MoveIt config (SRDF, kinematics)
+│   ├── cell_ops_cpp/       # Task nodes (C++17)
+│   ├── cell_scene_cpp/     # Scene loader (C++17)
+│   ├── doc/                # Doxygen mainpage
+│   └── Doxyfile            # Top-level Doxygen config
+├── build/                  # colcon build output (not committed)
+├── install/                # colcon install output (not committed)
+└── log/                    # colcon log output (not committed)
 ```
 
 ## License
