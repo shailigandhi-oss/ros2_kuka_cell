@@ -1,8 +1,0 @@
-<map id="cell_scene_cpp/include/cell_scene_cpp/urdf_collision_loader.hpp" name="cell_scene_cpp/include/cell_scene_cpp/urdf_collision_loader.hpp">
-<area shape="rect" id="node1" title="Load collision geometry from URDF into MoveIt CollisionObjects." alt="" coords="99,5,314,61"/>
-<area shape="rect" id="node2" href="$cell__scene__cpp_2include_2cell__scene__cpp_2types_8hpp.html" title="Core data types for scene and collision object specification." alt="" coords="47,117,235,143"/>
-<area shape="rect" id="node4" title=" " alt="" coords="5,199,64,225"/>
-<area shape="rect" id="node5" title=" " alt="" coords="218,199,281,225"/>
-<area shape="rect" id="node6" title=" " alt="" coords="311,109,511,151"/>
-<area shape="rect" id="node3" title=" " alt="" coords="113,199,169,225"/>
-</map>

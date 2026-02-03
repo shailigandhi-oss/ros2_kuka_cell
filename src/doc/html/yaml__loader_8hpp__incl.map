@@ -1,7 +1,0 @@
-<map id="cell_scene_cpp/include/cell_scene_cpp/yaml_loader.hpp" name="cell_scene_cpp/include/cell_scene_cpp/yaml_loader.hpp">
-<area shape="rect" id="node1" title="Load scene configuration from YAML (frame_id, collision_objects, objects)." alt="" coords="5,5,241,47"/>
-<area shape="rect" id="node2" title=" " alt="" coords="54,169,113,196"/>
-<area shape="rect" id="node3" href="$cell__scene__cpp_2include_2cell__scene__cpp_2types_8hpp.html" title="Core data types for scene and collision object specification." alt="" coords="96,95,284,121"/>
-<area shape="rect" id="node4" title=" " alt="" coords="149,169,205,196"/>
-<area shape="rect" id="node5" title=" " alt="" coords="229,169,292,196"/>
-</map>

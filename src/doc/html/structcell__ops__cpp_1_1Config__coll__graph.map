@@ -1,7 +1,0 @@
-<map id="cell_ops_cpp::Config" name="cell_ops_cpp::Config">
-<area shape="rect" id="node1" title="Full task configuration (arm, PTP, pick/place, gripper)." alt="" coords="317,81,472,108"/>
-<area shape="rect" id="node2" href="$structcell__ops__cpp_1_1GripperConfig.html" title="Gripper action client configuration." alt="" coords="5,5,208,32"/>
-<area shape="rect" id="node3" href="$structcell__ops__cpp_1_1PoseRPY.html" title="Position and orientation in roll&#45;pitch&#45;yaw (radians)." alt="" coords="22,56,191,83"/>
-<area shape="rect" id="node4" href="$structcell__ops__cpp_1_1GraspSpec.html" title="Grasp parameters for a pick (approach, grasp pose, retreat)." alt="" coords="15,107,198,133"/>
-<area shape="rect" id="node5" href="$structcell__ops__cpp_1_1PlaceSpec.html" title="Place parameters (surface, XY target, approach/retreat, orientation)." alt="" coords="17,157,196,184"/>
-</map>

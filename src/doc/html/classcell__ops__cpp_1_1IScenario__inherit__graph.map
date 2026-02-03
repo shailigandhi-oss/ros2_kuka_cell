@@ -1,5 +1,0 @@
-<map id="cell_ops_cpp::IScenario" name="cell_ops_cpp::IScenario">
-<area shape="rect" id="node1" title="Abstract base for executable robot cell scenarios." alt="" coords="125,5,298,32"/>
-<area shape="rect" id="node2" href="$classcell__ops__cpp_1_1ScenarioPTP.html" title="Point&#45;to&#45;point scenario: move EE to a single goal pose (from config)." alt="" coords="5,87,199,114"/>
-<area shape="rect" id="node3" href="$classcell__ops__cpp_1_1ScenarioPickPlace.html" title="Pick&#45;and&#45;place scenario: pick object from scene, place on configured surface, return home." alt="" coords="223,80,419,121"/>
-</map>

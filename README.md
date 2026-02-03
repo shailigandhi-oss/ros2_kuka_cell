@@ -96,18 +96,20 @@ ros2 launch cell_bringup bringup_cell_moveit.launch.py robot:=iiwa7 ee:=robotiq_
 
 ## Documentation (Doxygen)
 
-API and package documentation can be generated with Doxygen:
+API and package documentation can be generated locally with Doxygen:
 
 ```bash
 cd src
 doxygen Doxyfile
 ```
 
-Then open the generated index in a browser:
+Then open the generated docs in a browser:
 
-- **Workspace docs:** [src/doc/html/index.html](src/doc/html/index.html)
+```bash
+xdg-open doc/html/index.html
+```
 
-Per-package docs can be built from each package directory; see the individual package READMEs under `src/`.
+Per-package docs can also be built from each package directory; see the individual package READMEs under `src/`.
 
 ## Repository layout
 

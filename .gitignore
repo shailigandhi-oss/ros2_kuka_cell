@@ -3,6 +3,11 @@ build/
 install/
 log/
 
+# Generated Doxygen documentation
+src/doc/html/
+**/doc/html/
+**/doc/output/
+
 # IDE
 .vscode/
 .idea/

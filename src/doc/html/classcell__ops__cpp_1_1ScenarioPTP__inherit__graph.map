@@ -1,4 +1,0 @@
-<map id="cell_ops_cpp::ScenarioPTP" name="cell_ops_cpp::ScenarioPTP">
-<area shape="rect" id="node1" title="Point&#45;to&#45;point scenario: move EE to a single goal pose (from config)." alt="" coords="5,80,199,107"/>
-<area shape="rect" id="node2" href="$classcell__ops__cpp_1_1IScenario.html" title="Abstract base for executable robot cell scenarios." alt="" coords="15,5,189,32"/>
-</map>
