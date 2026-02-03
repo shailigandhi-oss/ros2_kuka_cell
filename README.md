@@ -1,6 +1,6 @@
-# cell-workcell
+# ros2_kuka_stack
 
-ROS 2 workspace for a **robot cell** workcell: **KUKA LBR iiwa7** arm with **Robotiq 2F-85** gripper. Includes robot description, ROS 2 control, MoveIt 2 motion planning, scene loading, and manipulation tasks (point-to-point and pick-and-place).
+ROS 2 stack for **KUKA LBR iiwa7** arm with **Robotiq 2F-85** gripper. Includes robot description, ROS 2 control, MoveIt 2 motion planning, scene loading, and manipulation tasks (point-to-point and pick-and-place).
 
 **C++ packages** (`cell_ops_cpp`, `cell_scene_cpp`) are built with **C++17**.
 
@@ -50,7 +50,7 @@ sudo apt install ros-dev-tools
 ```bash
 mkdir -p ~/cell_ws
 cd ~/cell_ws
-git clone https://github.com/YOUR_USERNAME/cell-workcell.git .
+git clone https://github.com/shailigandhi-oss/ros2_kuka_stack.git .
 ```
 
 2. **Clone dependencies using vcs:**
@@ -73,7 +73,6 @@ colcon build --symlink-install
 source install/setup.bash
 ```
 
-> **Note:** Replace `YOUR_USERNAME` with the actual GitHub username where this repo is hosted.
 
 ## Quick start
 
@@ -113,7 +112,7 @@ Per-package docs can be built from each package directory; see the individual pa
 ## Repository layout
 
 ```
-cell-workcell/
+ros2_kuka_stack/
 ├── README.md
 ├── repos.yaml              # vcs import file for dependencies
 ├── src/
