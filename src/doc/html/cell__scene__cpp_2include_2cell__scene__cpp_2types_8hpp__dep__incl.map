@@ -1,0 +1,12 @@
+<map id="cell_scene_cpp/include/cell_scene_cpp/types.hpp" name="cell_scene_cpp/include/cell_scene_cpp/types.hpp">
+<area shape="rect" id="node1" title="Core data types for scene and collision object specification." alt="" coords="486,5,678,47"/>
+<area shape="rect" id="node2" href="$collision__object__factory_8hpp.html" title="Build MoveIt CollisionObjects from ObjectSpec (primitives, mesh, URDF)." alt="" coords="603,95,785,151"/>
+<area shape="rect" id="node5" href="$mesh__loader_8hpp.html" title="Load mesh files (STL) into shape_msgs::Mesh for collision objects." alt="" coords="101,102,340,143"/>
+<area shape="rect" id="node8" href="$urdf__collision__loader_8hpp.html" title="Load collision geometry from URDF into MoveIt CollisionObjects." alt="" coords="364,95,579,151"/>
+<area shape="rect" id="node9" href="$yaml__loader_8hpp.html" title="Load scene configuration from YAML (frame_id, collision_objects, objects)." alt="" coords="809,102,1045,143"/>
+<area shape="rect" id="node3" href="$collision__object__factory_8cpp.html" title=" " alt="" coords="383,199,589,240"/>
+<area shape="rect" id="node4" href="$scene__loader__node_8cpp.html" title=" " alt="" coords="639,199,818,240"/>
+<area shape="rect" id="node6" href="$mesh__loader_8cpp.html" title=" " alt="" coords="5,199,148,240"/>
+<area shape="rect" id="node7" href="$urdf__collision__loader_8cpp.html" title=" " alt="" coords="173,199,359,240"/>
+<area shape="rect" id="node10" href="$yaml__loader_8cpp.html" title=" " alt="" coords="856,199,999,240"/>
+</map>

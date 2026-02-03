@@ -1,0 +1,49 @@
+/**
+ * @mainpage Cell Workspace Documentation
+ *
+ * @section intro Introduction
+ *
+ * This documentation is generated from the **src** workspace and covers the
+ * robot cell packages used to describe, bring up, plan, and control a workcell
+ * (default: KUKA LBR iiwa7 arm with Robotiq 2F-85 gripper).
+ *
+ * Each package under `src` that contains documentable code or READMEs is
+ * included recursively. You can also build documentation per package using
+ * that package’s own Doxyfile (e.g. `cell_ops_cpp/Doxyfile`).
+ *
+ * @section packages Packages
+ *
+ * | Package | Description |
+ * |---------|-------------|
+ * | **cell_bringup** | Launch and config: starts robot description, ROS 2 control, MoveIt, scene, task node, and RViz. See README for usage and how to add robots/end effectors. |
+ * | **cell_description** | URDF/xacro for the cell (robots, end effectors, environment). Defines the robot model used by bringup and MoveIt. |
+ * | **cell_moveit_config** | MoveIt config: SRDF, kinematics, planning pipelines, controllers. Used by cell_bringup when launching MoveIt. |
+ * | **cell_ops_cpp** | C++ ROS 2 node for cell tasks: PTP and pick-place using MoveIt and a gripper client. |
+ * | **cell_scene_cpp** | C++ ROS 2 node for loading the planning scene (YAML, meshes, URDF collision objects). |
+ *
+ * @section building Building This Documentation
+ *
+ * From the **src** directory:
+ *
+ * @code
+ * cd /path/to/workspace/src
+ * doxygen Doxyfile
+ * @endcode
+ *
+ * Open `doc/html/index.html` in a browser.
+ *
+ * @section per_package Per-Package Documentation
+ *
+ * To build only one package’s docs (e.g. cell_ops_cpp), run doxygen inside that package:
+ *
+ * @code
+ * cd cell_ops_cpp
+ * doxygen Doxyfile
+ * @endcode
+ *
+ * Package-specific Doxyfiles are in:
+ * - cell_ops_cpp/Doxyfile
+ * - cell_description/Doxyfile
+ * - cell_moveit_config/Doxyfile
+ * - cell_scene_cpp/Doxyfile
+ */

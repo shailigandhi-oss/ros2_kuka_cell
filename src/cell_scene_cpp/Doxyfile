@@ -1,0 +1,37 @@
+# Doxyfile for cell_scene_cpp (C++17, ROS 2)
+
+PROJECT_NAME           = "cell_scene_cpp"
+PROJECT_NUMBER         = "0.0.0"
+PROJECT_BRIEF          = "Scene and collision object loading for MoveIt (YAML, mesh, URDF)"
+OUTPUT_DIRECTORY       = doc
+INPUT                  = include/cell_scene_cpp \
+                         src
+FILE_PATTERNS          = *.hpp *.cpp
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_LINK_SOURCE = YES
+GENERATE_LATEX         = NO
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_TREEVIEW      = YES
+QUIET                  = NO
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = NO
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = NO
+PREDEFINED             = DOXYGEN_SKIP
+ALIASES                = "rst=\\par RST:"
+
+# C++ and ROS 2
+OPTIMIZE_OUTPUT_FOR_C  = NO
+CLANG_ASSISTED_PARSING = NO
+CPP_CLI_SUPPORT        = YES
+
+# Ignore build/install
+EXCLUDE_PATTERNS       = */build/* */install/* */test/*

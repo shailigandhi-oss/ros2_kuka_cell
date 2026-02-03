@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:macro name="env_table_visual" params="
+      name:=table
+      parent:=world
+      xyz:='0.8 0 0'
+      rpy:='0 0 0'
+      length:=1.2
+      width:=0.8
+      height:=0.75
+      thickness:=0.05
+    ">
+
+    <link name="${name}_visual_link">
+      <visual>
+        <origin xyz="0 0 ${height - thickness/2.0}" rpy="0 0 0"/>
+        <geometry><box size="${length} ${width} ${thickness}"/></geometry>
+      </visual>
+    </link>
+
+    <joint name="${name}_visual_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${name}_visual_link"/>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+    </joint>
+
+  </xacro:macro>
+
+</robot>

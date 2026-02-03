@@ -1,0 +1,28 @@
+move_group:
+  ros__parameters:
+    moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+    moveit_simple_controller_manager:
+      controller_names:
+        - joint_trajectory_controller
+        - gripper_trajectory_controller
+
+      joint_trajectory_controller:
+        type: FollowJointTrajectory
+        action_ns: follow_joint_trajectory
+        default: true
+        joints:
+          - lbr_A1
+          - lbr_A2
+          - lbr_A3
+          - lbr_A4
+          - lbr_A5
+          - lbr_A6
+          - lbr_A7
+
+      gripper_trajectory_controller:
+        type: FollowJointTrajectory
+        action_ns: follow_joint_trajectory
+        default: false
+        joints:
+          - rq_robotiq_85_left_knuckle_joint

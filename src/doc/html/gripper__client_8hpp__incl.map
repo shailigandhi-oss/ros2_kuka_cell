@@ -1,0 +1,8 @@
+<map id="cell_ops_cpp/include/cell_ops_cpp/gripper_client.hpp" name="cell_ops_cpp/include/cell_ops_cpp/gripper_client.hpp">
+<area shape="rect" id="node1" title="ROS 2 action client for gripper open/close via FollowJointTrajectory." alt="" coords="177,5,335,61"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,117,64,143"/>
+<area shape="rect" id="node3" title=" " alt="" coords="88,117,165,143"/>
+<area shape="rect" id="node4" title=" " alt="" coords="190,117,322,143"/>
+<area shape="rect" id="node5" title=" " alt="" coords="346,109,497,151"/>
+<area shape="rect" id="node6" title=" " alt="" coords="521,109,719,151"/>
+</map>

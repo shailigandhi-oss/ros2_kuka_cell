@@ -1,0 +1,51 @@
+/**
+ * @mainpage cell_ops_cpp
+ *
+ * @section intro Introduction
+ *
+ * **cell_ops_cpp** is a ROS 2 C++ package that runs robot cell manipulation tasks using
+ * MoveIt for motion planning and execution. It supports:
+ * - **Point-to-point (PTP)**: Move the end-effector to a configured goal pose.
+ * - **Pick-and-place**: Pick a box-shaped object from the planning scene, place it on
+ *   a configured surface, and return to home.
+ *
+ * Configuration is loaded from a single YAML file (arm group, named poses, PTP goal,
+ * pick/place parameters, gripper action). The node selects the scenario by the
+ * `task` parameter (`ptp` or `pick_place`) and runs it once.
+ *
+ * @section arch Architecture
+ *
+ * - **cell_ops_node**: ROS 2 node that loads config, builds a MoveIt context, creates
+ *   a scenario via makeScenario(), and runs it.
+ * - **Scenarios**: Implementations of IScenario (ScenarioPTP, ScenarioPickPlace) that
+ *   use MoveItContext to plan and execute motions and GripperClient for open/close.
+ * - **Config**: YAML → Config via loadConfig(); types and structs in types.hpp.
+ * - **Pick/place math**: getBoxInfo(), computePickTopDown(), computePlaceOnSurface()
+ *   in pick_place_math.hpp/cpp for approach/grasp/retreat and place poses.
+ *
+ * @section usage Usage
+ *
+ * Run with a config file and task name:
+ * @code
+ * ros2 run cell_ops_cpp cell_ops_node --ros-args -p config:=/path/to/tasks.yaml -p task:=ptp
+ * ros2 run cell_ops_cpp cell_ops_node --ros-args -p config:=/path/to/tasks.yaml -p task:=pick_place
+ * @endcode
+ *
+ * @section files Key Files
+ *
+ * | File | Description |
+ * |------|-------------|
+ * | types.hpp | Config, GraspSpec, PlaceSpec, PoseRPY, GripperConfig, enums |
+ * | scenario.hpp | IScenario interface |
+ * | scenario_factory.hpp | ScenarioPTP, ScenarioPickPlace, makeScenario() |
+ * | moveit_context.hpp | MoveItContext, makeContext() |
+ * | config_loader.hpp | loadConfig() |
+ * | gripper_client.hpp | GripperClient (FollowJointTrajectory) |
+ * | pick_place_math.hpp | PickPlan, PlacePlan, getBoxInfo(), computePickTopDown(), computePlaceOnSurface() |
+ *
+ * @section deps Dependencies
+ *
+ * - ROS 2: rclcpp, rclcpp_action, moveit_ros_planning_interface, moveit_msgs,
+ *   geometry_msgs, tf2, tf2_geometry_msgs, control_msgs, trajectory_msgs
+ * - yaml-cpp (system package)
+ */

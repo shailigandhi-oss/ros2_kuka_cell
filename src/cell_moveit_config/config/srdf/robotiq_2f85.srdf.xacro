@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:macro name="srdf_robotiq_2f85">
+
+    <!-- Gripper group -->
+    <group name="gripper">
+      <joint name="rq_robotiq_85_left_knuckle_joint"/>
+      <joint name="rq_robotiq_85_right_knuckle_joint"/>
+      <joint name="rq_robotiq_85_left_inner_knuckle_joint"/>
+      <joint name="rq_robotiq_85_right_inner_knuckle_joint"/>
+      <joint name="rq_robotiq_85_left_finger_tip_joint"/>
+      <joint name="rq_robotiq_85_right_finger_tip_joint"/>
+    </group>
+
+    <!-- End-effector association -->
+    <end_effector
+      name="robotiq"
+      parent_link="lbr_link_ee"
+      group="gripper"/>
+
+    <!-- Disable collisions between tool link and gripper (mounted contact) -->
+    <disable_collisions link1="lbr_link_7" link2="rq_robotiq_85_base_link" reason="Mounted"/>
+    <disable_collisions link1="lbr_link_ee" link2="rq_robotiq_85_base_link" reason="Mounted"/>
+
+    <!-- Often needed: tool link vs knuckle links (touching by design) -->
+    <disable_collisions link1="lbr_link_ee" link2="rq_robotiq_85_left_knuckle_link" reason="Mounted"/>
+    <disable_collisions link1="lbr_link_ee" link2="rq_robotiq_85_right_knuckle_link" reason="Mounted"/>
+
+    <!-- Sometimes needed depending on meshes -->
+    <disable_collisions link1="lbr_link_ee" link2="rq_robotiq_85_left_inner_knuckle_link" reason="Mounted"/>
+    <disable_collisions link1="lbr_link_ee" link2="rq_robotiq_85_right_inner_knuckle_link" reason="Mounted"/>
+
+    <!-- Robotiq internal adjacent contacts -->
+    <disable_collisions link1="rq_robotiq_85_base_link" link2="rq_robotiq_85_left_inner_knuckle_link" reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_base_link" link2="rq_robotiq_85_left_knuckle_link" reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_left_finger_tip_link"  link2="rq_robotiq_85_left_inner_knuckle_link"  reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_left_finger_tip_link"  link2="rq_robotiq_85_left_finger_link"  reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_left_finger_link"  link2="rq_robotiq_85_left_knuckle_link"  reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_left_inner_knuckle_link"  link2="rq_robotiq_85_left_finger_link"  reason="Adjacent"/>
+
+    <disable_collisions link1="rq_robotiq_85_base_link" link2="rq_robotiq_85_right_inner_knuckle_link" reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_base_link" link2="rq_robotiq_85_right_knuckle_link" reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_right_finger_tip_link" link2="rq_robotiq_85_right_inner_knuckle_link" reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_right_finger_tip_link"  link2="rq_robotiq_85_right_finger_link"  reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_right_finger_link" link2="rq_robotiq_85_right_knuckle_link" reason="Adjacent"/>
+    <disable_collisions link1="rq_robotiq_85_right_inner_knuckle_link"  link2="rq_robotiq_85_right_finger_link"  reason="Adjacent"/>
+  </xacro:macro>
+
+</robot>

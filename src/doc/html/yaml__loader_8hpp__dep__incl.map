@@ -1,0 +1,5 @@
+<map id="cell_scene_cpp/include/cell_scene_cpp/yaml_loader.hpp" name="cell_scene_cpp/include/cell_scene_cpp/yaml_loader.hpp">
+<area shape="rect" id="node1" title="Load scene configuration from YAML (frame_id, collision_objects, objects)." alt="" coords="69,5,305,47"/>
+<area shape="rect" id="node2" href="$scene__loader__node_8cpp.html" title=" " alt="" coords="5,95,184,136"/>
+<area shape="rect" id="node3" href="$yaml__loader_8cpp.html" title=" " alt="" coords="209,95,351,136"/>
+</map>

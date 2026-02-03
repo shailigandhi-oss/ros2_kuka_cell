@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="cell">
+
+  <link name="world"/>
+
+  <xacro:include filename="$(find cell_description)/urdf/robots/iiwa7.xacro"/>
+  <xacro:include filename="$(find cell_description)/urdf/end_effectors/robotiq_2f85.xacro"/>
+  <xacro:include filename="$(find cell_description)/urdf/environment/table_visual.xacro"/>
+  <xacro:include filename="$(find cell_description)/urdf/ros2_control/cell_ros2_control.xacro"/>
+
+  <xacro:macro name="cell" params="
+      robot:=iiwa7
+      ee:=robotiq_2f85
+
+      robot_xyz:='0 0 0' robot_rpy:='0 0 0'
+      ee_xyz:='0 0 0' ee_rpy:='0 0 0'
+
+      robot_tool_link:='lbr_link_ee'
+    ">
+
+    <xacro:if value="${robot == 'iiwa7'}">
+      <xacro:robot_iiwa7 xyz="${robot_xyz}" rpy="${robot_rpy}"/>
+    </xacro:if>
+
+    <xacro:if value="${ee == 'robotiq_2f85'}">
+      <xacro:ee_robotiq_2f85 prefix="rq_" parent_link="${robot_tool_link}" xyz="${ee_xyz}" rpy="${ee_rpy}"/>
+    </xacro:if>
+
+    <xacro:cell_ros2_control/>
+
+  </xacro:macro>
+
+  <xacro:cell/>
+
+</robot>

@@ -1,0 +1,54 @@
+arm_group: arm
+ee_link: lbr_link_ee
+world_frame: world
+
+named_poses:
+  home: [0.0, 0.436332, 0.0, 1.5708, 0.0, 0.0, 0.0]
+
+ptp:
+  start: home
+  goal_pose:
+    xyz: [-0.30, -0.20, 0.75]
+    rpy: [3.14159, 0.0, 0.0]
+
+pick_place:
+  object_id: part_1
+
+  grasp:
+    # strategy options:
+    #   - top_down            : EE approaches along -Z in world, yaw fixed
+    #   - top_down_align_obj  : top_down but yaw aligns to object yaw (if available)
+    strategy: top_down
+
+    approach_offset: 0.20       # meters above grasp
+    retreat_offset: 0.20        # meters above grasp after attach
+    grasp_clearance: 0.08       # meters above object top surface for grasp pose
+    tcp_z_offset: 0.00          # extra EE offset along world Z (+ up); use if ee_link isn't at fingertips
+
+    # used by top_down strategies
+    yaw: 0.0                    # radians, ignored if strategy aligns yaw to object
+
+
+  place:
+    # strategy options:
+    #   - on_surface_xy        : compute Z from surface top + object height/2 + clearance, use xy
+    #   - on_surface_xy_align  : same as on_surface_xy but yaw aligns to surface yaw (if available)
+    #   - keep_grasp_rpy       : keep the grasp orientation (useful when tool must stay fixed)
+    strategy: on_surface_xy
+
+    surface_id: table_top_2     # collision object id for support surface
+    xy: [0.05, -0.50]           # target placement X,Y in world
+
+    approach_offset: 0.20       # meters above place pose
+    retreat_offset: 0.20
+    place_clearance: 0.08      # meters above surface
+
+    # Orientation spec used by strategies that need a fixed rpy
+    rpy: [3.14159, 0.0, 0.0]
+
+gripper:
+  controller_action: /gripper_trajectory_controller/follow_joint_trajectory
+  driver_joint: rq_robotiq_85_left_knuckle_joint
+  open:  0.0
+  close: 0.79
+  seconds: 1.0

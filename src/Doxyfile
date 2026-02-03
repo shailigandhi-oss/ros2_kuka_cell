@@ -1,0 +1,62 @@
+# Top-level Doxyfile for the src workspace
+# Run from the src directory: doxygen Doxyfile
+# Recursively documents all packages that have Doxygen content (cell_* packages).
+# Each package may also be built separately with its own Doxyfile for package-local docs.
+
+DoxygenLayoutFile     = ""
+PROJECT_NAME          = "Cell Workspace"
+PROJECT_NUMBER        = "1.0"
+PROJECT_BRIEF         = "Robot cell packages: description, bringup, MoveIt config, scene loading, and task execution"
+
+# Recursively scan these packages (same content as their internal Doxyfiles use).
+# doc/ last so its \mainpage is used as the workspace main page.
+INPUT                 = cell_ops_cpp \
+                        cell_description \
+                        cell_moveit_config \
+                        cell_scene_cpp \
+                        cell_bringup \
+                        doc
+
+RECURSIVE             = YES
+
+# Document headers, sources, and markdown/readme
+FILE_PATTERNS         = *.hpp *.h *.cpp *.c *.md *.dox
+
+# Exclude build artifacts and tests
+EXCLUDE_PATTERNS      = */build/* \
+                        */install/* \
+                        */.git/* \
+                        */test/* \
+                        */tests/* \
+                        *.xacro
+
+# Output
+OUTPUT_DIRECTORY      = doc
+GENERATE_HTML         = YES
+GENERATE_LATEX        = NO
+GENERATE_TREEVIEW     = YES
+
+# Main page is doc/mainpage.dox ( \mainpage ) from INPUT.
+
+# C++ and general
+EXTRACT_ALL           = YES
+EXTRACT_STATIC        = YES
+EXTRACT_LOCAL_CLASSES = YES
+SOURCE_BROWSER        = YES
+INLINE_SOURCES        = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION   = YES
+JAVADOC_AUTOBRIEF     = YES
+OPTIMIZE_OUTPUT_FOR_C = NO
+PREDEFINED            = DOXYGEN_SKIP
+ENABLE_PREPROCESSING  = YES
+MACRO_EXPANSION       = NO
+EXPAND_ONLY_PREDEF    = NO
+SKIP_FUNCTION_MACROS  = YES
+
+WARNINGS              = YES
+WARN_IF_UNDOCUMENTED  = NO
+WARN_IF_DOC_ERROR    = YES
+
+# Markdown as mainpage: use doc/mainpage.dox via INPUT; no USE_MDFILE_AS_MAINPAGE
+# so that doc/mainpage.dox \mainpage is used as the start page.

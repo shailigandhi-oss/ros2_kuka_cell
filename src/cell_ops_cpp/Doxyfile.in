@@ -1,0 +1,45 @@
+# Doxyfile for cell_ops_cpp (configured by CMake)
+# Standalone: run from package root: doxygen Doxyfile (after copying and fixing paths)
+
+DoxygenLayoutFile     = ""
+PROJECT_NAME          = "cell_ops_cpp"
+PROJECT_NUMBER        = "0.0.0"
+PROJECT_BRIEF          = "ROS 2 robot cell manipulation (PTP, pick-place) with MoveIt"
+OUTPUT_DIRECTORY       = @CMAKE_CURRENT_BINARY_DIR@/doc/output
+INPUT                 = @CMAKE_CURRENT_SOURCE_DIR@/doc/mainpage.dox \
+                        @CMAKE_CURRENT_SOURCE_DIR@/include/cell_ops_cpp
+FILE_PATTERNS         = *.hpp *.h
+RECURSIVE             = YES
+GENERATE_LATEX         = NO
+GENERATE_HTML          = YES
+GENERATE_TREEVIEW      = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+EXTRACT_ANON_NSPACES   = NO
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+STRIP_FROM_PATH        =
+STRIP_FROM_INC_PATH    =
+JAVADOC_AUTOBRIEF      = YES
+QT_AUTOBRIEF           = NO
+MULTILINE_CPP_IS_BRIEF = NO
+ALIASES                =
+OPTIMIZE_OUTPUT_FOR_C  = NO
+OPTIMIZE_OUTPUT_JAVA   = NO
+OPTIMIZE_OUTPUT_VHDL   = NO
+PREDEFINED             = DOXYGEN_SKIP
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = NO
+EXPAND_ONLY_PREDEF     = NO
+SKIP_FUNCTION_MACROS   = YES
+TYPEDEF_HIDES_STRUCT   = NO
+CASE_SENSE_NAMES       = YES
+HIDE_SCOPE_NAMES       = NO
+HIDE_COMPOUND_REFERENCE= NO
+SHOW_NAMESPACES        = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = NO
+WARN_IF_DOC_ERROR      = YES

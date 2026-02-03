@@ -1,0 +1,4 @@
+<map id="cell_ops_cpp::ScenarioPickPlace" name="cell_ops_cpp::ScenarioPickPlace">
+<area shape="rect" id="node1" title="Pick&#45;and&#45;place scenario: pick object from scene, place on configured surface, return home." alt="" coords="5,80,201,121"/>
+<area shape="rect" id="node2" href="$classcell__ops__cpp_1_1IScenario.html" title="Abstract base for executable robot cell scenarios." alt="" coords="17,5,190,32"/>
+</map>

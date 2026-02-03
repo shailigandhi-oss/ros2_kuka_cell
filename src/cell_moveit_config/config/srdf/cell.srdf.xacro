@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="cell">
+
+  <xacro:include filename="$(find cell_moveit_config)/config/srdf/iiwa7.srdf.xacro"/>
+  <xacro:include filename="$(find cell_moveit_config)/config/srdf/robotiq_2f85.srdf.xacro"/>
+
+  <!-- Compose semantic pieces -->
+  <xacro:macro name="cell_semantic" params="robot:=iiwa7 ee:=robotiq_2f85">
+
+    <xacro:if value="${robot == 'iiwa7'}">
+      <xacro:srdf_iiwa7/>
+    </xacro:if>
+
+    <xacro:if value="${ee == 'robotiq_2f85'}">
+      <xacro:srdf_robotiq_2f85/>
+    </xacro:if>
+
+  </xacro:macro>
+
+  <!-- CRITICAL: actually invoke it so SRDF outputs non-empty -->
+  <xacro:cell_semantic/>
+
+</robot>

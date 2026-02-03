@@ -1,0 +1,23 @@
+frame_id: world
+
+cell:
+  robot: iiwa7
+  end_effector: robotiq_2f85
+  with_table_visual: true
+
+poses:
+  robot:
+    xyz: [0.0, 0.0, 0.0]
+    rpy: [0.0, 0.0, 0.0]
+  ee:
+    xyz: [0.0, 0.0, 0.0]
+    rpy: [0.0, 0.0, 0.0]
+
+# Collision objects for planning scene (runtime)
+objects:
+  - id: table_top
+    type: box
+    size: [1.2, 0.8, 0.05]
+    pose:
+      xyz: [0.8, 0.0, 0.725]   # tabletop center
+      rpy: [0.0, 0.0, 0.0]

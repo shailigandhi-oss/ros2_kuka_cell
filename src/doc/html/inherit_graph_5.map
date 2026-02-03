@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classcell__ops__cpp_1_1IScenario.html" title="Abstract base for executable robot cell scenarios." alt="" coords="5,35,179,61"/>
+<area shape="rect" id="node2" href="$classcell__ops__cpp_1_1ScenarioPTP.html" title="Point&#45;to&#45;point scenario: move EE to a single goal pose (from config)." alt="" coords="228,5,421,32"/>
+<area shape="rect" id="node3" href="$classcell__ops__cpp_1_1ScenarioPickPlace.html" title="Pick&#45;and&#45;place scenario: pick object from scene, place on configured surface, return home." alt="" coords="227,57,423,98"/>
+</map>

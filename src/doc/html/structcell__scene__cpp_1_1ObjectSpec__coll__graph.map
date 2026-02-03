@@ -1,0 +1,4 @@
+<map id="cell_scene_cpp::ObjectSpec" name="cell_scene_cpp::ObjectSpec">
+<area shape="rect" id="node1" title="Specification for a single collision or scene object." alt="" coords="5,95,207,121"/>
+<area shape="rect" id="node2" href="$structcell__scene__cpp_1_1PoseRPY.html" title="Pose specified as position (x,y,z) and RPY orientation (roll, pitch, yaw)." alt="" coords="14,5,198,32"/>
+</map>

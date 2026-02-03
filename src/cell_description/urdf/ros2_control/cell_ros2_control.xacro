@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- One combined ros2_control system using Fake hardware -->
+  <xacro:macro name="cell_ros2_control" params="">
+
+    <ros2_control name="cell_system" type="system">
+      <hardware>
+        <!-- Fake hardware backend -->
+        <plugin>mock_components/GenericSystem</plugin>
+      </hardware>
+
+      <!-- ===== Robotiq 2F-85 joints (prefixed) ===== -->
+      <joint name="rq_robotiq_85_left_knuckle_joint">
+        <command_interface name="position"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="rq_robotiq_85_right_knuckle_joint">
+        <command_interface name="position"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="rq_robotiq_85_left_inner_knuckle_joint">
+        <command_interface name="position"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="rq_robotiq_85_right_inner_knuckle_joint">
+        <command_interface name="position"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="rq_robotiq_85_left_finger_tip_joint">
+        <command_interface name="position"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="rq_robotiq_85_right_finger_tip_joint">
+        <command_interface name="position"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+
+    </ros2_control>
+
+  </xacro:macro>
+
+</robot>

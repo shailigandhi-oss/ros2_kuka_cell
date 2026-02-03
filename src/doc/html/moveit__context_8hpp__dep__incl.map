@@ -1,0 +1,7 @@
+<map id="cell_ops_cpp/include/cell_ops_cpp/moveit_context.hpp" name="cell_ops_cpp/include/cell_ops_cpp/moveit_context.hpp">
+<area shape="rect" id="node1" title="MoveIt planning context (node, move group, planning scene)." alt="" coords="99,5,258,61"/>
+<area shape="rect" id="node2" href="$scenario__factory_8hpp.html" title="Concrete scenarios (PTP, pick&#45;place) and factory to create them." alt="" coords="175,109,343,165"/>
+<area shape="rect" id="node3" href="$cell__ops__node_8cpp.html" title=" " alt="" coords="5,213,160,255"/>
+<area shape="rect" id="node4" href="$scenario__pick__place_8cpp.html" title=" " alt="" coords="184,213,371,255"/>
+<area shape="rect" id="node5" href="$scenario__ptp_8cpp.html" title=" " alt="" coords="395,213,581,255"/>
+</map>

@@ -1,0 +1,17 @@
+# Doxygen configuration for cell_moveit_config
+# This package contains only configuration (YAML, xacro); no C++/Python source.
+# Doxygen is used only to build HTML documentation from this README.
+
+PROJECT_NAME          = "cell_moveit_config"
+PROJECT_BRIEF         = "MoveIt configuration for the cell robot workcell"
+OUTPUT_DIRECTORY      = doc
+INPUT                 = README.md
+FILE_PATTERNS         = *.md
+RECURSIVE             = NO
+GENERATE_HTML         = YES
+GENERATE_LATEX        = NO
+GENERATE_RTF          = NO
+GENERATE_MAN          = NO
+USE_MDFILE_AS_MAINPAGE = README.md
+DISABLE_INDEX         = YES
+GENERATE_TREEVIEW     = NO

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Include the file that DEFINES the iiwa7 macro (not a file that instantiates it) -->
+  <xacro:include filename="$(find lbr_description)/urdf/iiwa7/iiwa7_description.xacro"/>
+
+  <!-- Provide a macro that instantiates exactly once, but WITHOUT pulling in other top-level includes -->
+  <xacro:macro name="robot_iiwa7" params="xyz:='0 0 0' rpy:='0 0 0'">
+
+    <!-- This macro name is confirmed to exist in iiwa7_description.xacro -->
+    <xacro:iiwa7/>
+
+    <joint name="iiwa_world_joint" type="fixed">
+      <parent link="world"/>
+      <child link="lbr_link_0"/>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+    </joint>
+
+  </xacro:macro>
+
+</robot>

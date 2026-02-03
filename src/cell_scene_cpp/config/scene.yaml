@@ -1,0 +1,24 @@
+frame_id: world
+
+collision_objects:
+  - id: table_top_1
+    type: box
+    size: [0.4, 0.4, 0.05]
+    pose:
+      xyz: [-0.5, 0.0, 0.3]
+      rpy: [0.0, 0.0, 1.47]
+
+  - id: table_top_2
+    type: box
+    size: [0.4, 0.4, 0.05]
+    pose:
+      xyz: [0.0, -0.5, 0.3]
+      rpy: [0.0, 0.0, 0.0]
+
+objects:
+  - id: part_1
+    type: box
+    size: [0.05, 0.05, 0.10]
+    pose:
+      xyz: [-0.5, 0.0, 0.375]
+      rpy: [0.0, 0.0, 0.0]

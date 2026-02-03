@@ -1,0 +1,2 @@
+joint_limits:
+  # Fill with real joint names later; MoveIt can run without custom limits initially

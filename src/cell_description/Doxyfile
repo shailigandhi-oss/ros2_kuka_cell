@@ -1,0 +1,17 @@
+# Doxygen configuration for cell_description
+# This package contains only description and config (xacro, YAML); no C++/Python source.
+# Doxygen is used only to build HTML documentation from this README.
+
+PROJECT_NAME          = "cell_description"
+PROJECT_BRIEF         = "URDF and configuration for the cell workcell (iiwa7 + Robotiq 2F-85)"
+OUTPUT_DIRECTORY      = doc
+INPUT                 = README.md
+FILE_PATTERNS         = *.md
+RECURSIVE             = NO
+GENERATE_HTML         = YES
+GENERATE_LATEX        = NO
+GENERATE_RTF          = NO
+GENERATE_MAN          = NO
+USE_MDFILE_AS_MAINPAGE = README.md
+DISABLE_INDEX         = YES
+GENERATE_TREEVIEW     = NO
