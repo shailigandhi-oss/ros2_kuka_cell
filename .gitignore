@@ -21,3 +21,8 @@ __pycache__/
 # OS
 .DS_Store
 *~
+
+# Dependencies managed by repos.yaml
+src/lbr_fri_ros2/
+src/lbr_fri_ros2_stack/
+src/ros2_robotiq_gripper/
