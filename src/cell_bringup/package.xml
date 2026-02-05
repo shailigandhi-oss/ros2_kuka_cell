@@ -4,7 +4,7 @@
   <name>cell_bringup</name>
   <version>0.0.0</version>
   <description>Launch and configuration for bringing up the cell workcell (robot + end effector, ROS 2 control, MoveIt, RViz).</description>
-  <maintainer email="jdesai41@gatech.edu">jaineel</maintainer>
+  <maintainer email="shaili.gandhi@gmail.com">shaili</maintainer>
   <license>TODO: License declaration</license>
 
   <depend>launch</depend>
